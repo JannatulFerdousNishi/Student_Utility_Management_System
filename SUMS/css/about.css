@@ -1,0 +1,469 @@
+/* Import IUB Theme */
+@import url('iub-theme.css');
+
+/* About Page Spe,cific Styles - Enhanced with IUB branding */
+body {
+  font-family: var(--iub-font-primary);
+  background: linear-gradient(135deg, var(--iub-off-white) 0%, var(--iub-light-gray) 100%);
+  color: var(--iub-dark-gray);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Container to center content and limit width - Enhanced with IUB branding */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--iub-spacing-lg);
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: var(--iub-border-radius-xl);
+  box-shadow: var(--iub-shadow-lg);
+  margin-top: var(--iub-spacing-lg);
+  margin-bottom: var(--iub-spacing-lg);
+  border: 2px solid var(--iub-primary-blue);
+  position: relative;
+}
+
+.container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--iub-primary-blue), var(--iub-gold), var(--iub-primary-blue));
+  border-radius: var(--iub-border-radius-xl) var(--iub-border-radius-xl) 0 0;
+}
+
+/* Headings with improved typography - Enhanced with IUB branding */
+h1 {
+  color: var(--iub-primary-blue);
+  font-weight: 700;
+  margin-bottom: var(--iub-spacing-lg);
+  margin-top: var(--iub-spacing-xl);
+  font-size: 2.5rem;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background: linear-gradient(135deg, var(--iub-primary-blue) 0%, var(--iub-secondary-blue) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+h2 {
+  color: var(--iub-primary-blue);
+  font-weight: 600;
+  margin-bottom: var(--iub-spacing-lg);
+  margin-top: var(--iub-spacing-xl);
+  font-size: 1.8rem;
+  border-left: 4px solid var(--iub-gold);
+  padding-left: var(--iub-spacing-md);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h3 {
+  font-weight: 600;
+  margin-top: var(--iub-spacing-lg);
+  margin-bottom: var(--iub-spacing-md);
+  font-size: 1.3rem;
+  color: var(--iub-primary-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Paragraph and list styling with better readability - Enhanced with IUB branding */
+p {
+  font-size: 1.1rem;
+  margin-bottom: var(--iub-spacing-lg);
+  text-align: justify;
+  color: var(--iub-dark-gray);
+  line-height: 1.8;
+}
+
+ul {
+  margin: 0 0 var(--iub-spacing-lg) var(--iub-spacing-lg);
+  font-size: 1.1rem;
+  color: var(--iub-dark-gray);
+}
+
+ul li {
+  margin-bottom: var(--iub-spacing-sm);
+  line-height: 1.6;
+  transition: color var(--iub-transition-fast);
+}
+
+ul li:hover {
+  color: var(--iub-primary-blue);
+}
+
+/* Section specific styling */
+
+/* Overview section */
+.overview {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.overview p {
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+/* Image styling - centered with enhanced styling */
+.overview img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 40px auto;
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.overview img:hover {
+  transform: scale(1.02);
+}
+
+/* Vision & Mission section - Enhanced with IUB branding */
+.vision-mission {
+  background: linear-gradient(135deg, var(--iub-primary-blue) 0%, var(--iub-secondary-blue) 100%);
+  padding: var(--iub-spacing-xl);
+  border-radius: var(--iub-border-radius-xl);
+  margin: var(--iub-spacing-xl) 0;
+  color: var(--iub-white);
+  box-shadow: var(--iub-shadow-lg);
+  border: 2px solid var(--iub-gold);
+}
+
+.vision-mission h2 {
+  color: var(--iub-white);
+  border-left: 4px solid var(--iub-gold);
+}
+
+.vision-mission h3 {
+  color: var(--iub-white);
+  font-size: 1.4rem;
+}
+
+.vision-mission p, .vision-mission ul {
+  max-width: 800px;
+  margin: 0 auto var(--iub-spacing-lg) auto;
+  color: var(--iub-white);
+}
+
+.vision-mission ul li {
+  color: var(--iub-white);
+}
+
+/* Pillars section - Enhanced with IUB branding */
+.pillars {
+  margin: var(--iub-spacing-xl) 0;
+}
+
+.pillars h2 {
+  margin-top: var(--iub-spacing-xl);
+  text-align: center;
+}
+
+.pillars p {
+  max-width: 800px;
+  margin: 0 auto var(--iub-spacing-lg) auto;
+  font-size: 1.15rem;
+}
+
+/* Campus section - Enhanced with IUB branding */
+.campus {
+  background: linear-gradient(135deg, var(--iub-gold) 0%, var(--iub-light-gold) 100%);
+  padding: var(--iub-spacing-xl);
+  border-radius: var(--iub-border-radius-xl);
+  margin: var(--iub-spacing-xl) 0;
+  color: var(--iub-dark-gray);
+  box-shadow: var(--iub-shadow-lg);
+  border: 2px solid var(--iub-primary-blue);
+}
+
+.campus h2 {
+  color: var(--iub-primary-blue);
+  border-left: 4px solid var(--iub-primary-blue);
+}
+
+.campus h3 {
+  color: var(--iub-primary-blue);
+  font-size: 1.4rem;
+}
+
+.campus p {
+  max-width: 800px;
+  margin: 0 auto var(--iub-spacing-lg) auto;
+  color: var(--iub-dark-gray);
+  font-size: 1.15rem;
+}
+
+/* Swiper sections - Enhanced with IUB branding */
+.swiper-section, .swiper-section-alt {
+  margin: var(--iub-spacing-xxl) 0;
+  padding: var(--iub-spacing-xl);
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: var(--iub-border-radius-xl);
+  box-shadow: var(--iub-shadow-lg);
+  border: 2px solid var(--iub-primary-blue);
+}
+
+.swiper-section h2, .swiper-section-alt h2 {
+  text-align: center;
+  margin-bottom: var(--iub-spacing-lg);
+  font-size: 2rem;
+  color: var(--iub-primary-blue);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Swiper styling - Enhanced with IUB branding and smaller size */
+.swiper {
+  width: 100%;
+  height: 180px; /* Smaller gallery height */
+  border-radius: var(--iub-border-radius-xl);
+  overflow: hidden;
+  box-shadow: var(--iub-shadow-xl);
+  border: 2px solid var(--iub-light-gray);
+  position: relative;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Swiper navigation buttons - Enhanced with IUB branding and improved visibility */
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--iub-primary-blue);
+  background: rgba(255, 255, 255, 0.95);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  box-shadow: var(--iub-shadow-lg);
+  transition: all var(--iub-transition-fast);
+  z-index: 10; /* Ensure buttons are above slides */
+  position: absolute; /* Ensure proper positioning */
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: rgba(255, 255, 255, 1);
+  transform: scale(1.1);
+  color: var(--iub-secondary-blue);
+}
+
+/* Swiper pagination - Enhanced with IUB branding */
+.swiper-pagination-bullet {
+  background: var(--iub-primary-blue);
+  opacity: 0.5;
+  transition: all var(--iub-transition-fast);
+}
+
+.swiper-pagination-bullet-active {
+  opacity: 1;
+  background: var(--iub-primary-blue);
+  transform: scale(1.2);
+}
+
+/* Co-curricular activities section - Enhanced with IUB branding */
+.co-curricular-activities {
+  max-width: 1000px;
+  margin: var(--iub-spacing-xxl) auto;
+  padding: var(--iub-spacing-xl);
+  background: linear-gradient(135deg, var(--iub-off-white) 0%, var(--iub-light-gray) 100%);
+  border-radius: var(--iub-border-radius-xl);
+  box-shadow: var(--iub-shadow-lg);
+  border: 2px solid var(--iub-primary-blue);
+}
+
+.co-curricular-activities h2 {
+  color: var(--iub-primary-blue);
+  font-weight: 600;
+  font-size: 2rem;
+  margin-bottom: var(--iub-spacing-lg);
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.co-curricular-activities p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  text-align: justify;
+  color: var(--iub-dark-gray);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  h3 {
+    font-size: 1.2rem;
+  }
+
+  p, ul {
+    font-size: 1rem;
+  }
+
+  .swiper {
+    height: 120px; /* Even smaller slides on mobile */
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 40px;
+    height: 40px;
+  }
+
+  .vision-mission,
+  .campus,
+  .co-curricular-activities {
+    padding: 20px;
+  }
+}
+
+/* Footer styling improvements - Enhanced with IUB branding */
+footer {
+  background: linear-gradient(135deg, var(--iub-primary-blue) 0%, var(--iub-secondary-blue) 100%);
+  color: var(--iub-white);
+  padding: var(--iub-spacing-xl) var(--iub-spacing-lg);
+  margin-top: var(--iub-spacing-xxl);
+  position: relative;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--iub-gold), var(--iub-light-gold), var(--iub-gold));
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--iub-spacing-lg);
+}
+
+.footer-logo-social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--iub-spacing-lg);
+}
+
+.footer-logo {
+  width: 80px;
+  height: auto;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+.footer-section h3 {
+  color: var(--iub-white);
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.footer-section p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--iub-white);
+}
+
+/* Updated footer links and email colors */
+.footer-section a {
+  color: var(--iub-gold); /* Changed to IUB gold color */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section a:hover {
+  color: var(--iub-light-gold); /* Lighter gold on hover */
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--iub-white); /* White color for footer links */
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--iub-gold); /* Gold color on hover */
+}
+
+/* Specific styling for email links in footer */
+.footer-contact a {
+  color: #fff !important;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: var(--iub-light-gold); /* Lighter gold on hover */
+  text-decoration: underline;
+}

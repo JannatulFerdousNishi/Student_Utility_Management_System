@@ -1,0 +1,403 @@
+/* Import IUB Theme */
+@import url('iub-theme.css');
+
+/* Home Page Specific Styles */
+body {
+  font-family: var(--iub-font-primary);
+  background: var(--iub-white);
+  color: var(--iub-dark-gray);
+  line-height: 1.6;
+}
+
+/* Navbar - Enhanced with IUB branding */
+.navbar {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--iub-spacing-md) var(--iub-spacing-xl);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: var(--iub-shadow-md);
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: var(--iub-spacing-md);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.navbar .logo img {
+  width: 50px;
+  height: auto;
+  transition: transform var(--iub-transition-fast);
+}
+
+.navbar .logo img:hover {
+  transform: scale(1.05);
+}
+
+.navbar nav a {
+  color: var(--iub-white);
+  margin-left: var(--iub-spacing-lg);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color var(--iub-transition-fast);
+  position: relative;
+}
+
+.navbar nav a:hover {
+  color: var(--iub-gold);
+}
+
+.navbar nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--iub-gold);
+  transition: width var(--iub-transition-fast);
+}
+
+.navbar nav a:hover::after {
+  width: 100%;
+}
+
+/* Banner - Enhanced with IUB branding */
+.banner {
+  width: 100%;
+  height: 450px;
+  background-image: url('../picture/iub_main_building.png');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  filter: brightness(1.05);
+  box-shadow: inset 0 0 100px rgba(0,0,0,0.15);
+}
+
+.banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(26, 59, 133, 0.3), rgba(212, 175, 55, 0.2));
+  z-index: 1;
+}
+
+/* About Section - Enhanced with IUB branding */
+.about-section {
+  max-width: 1100px;
+  margin: var(--iub-spacing-xl) auto var(--iub-spacing-xxl);
+  display: flex;
+  gap: var(--iub-spacing-xl);
+  padding: 0 var(--iub-spacing-lg);
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Images stacked with offset to create layered effect */
+.about-images {
+  position: relative;
+  flex: 1 1 450px;
+  min-width: 320px;
+  height: 320px;
+}
+
+.about-images img {
+  border-radius: var(--iub-border-radius-lg);
+  box-shadow: var(--iub-shadow-xl);
+  position: absolute;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transition: transform var(--iub-transition-normal);
+  cursor: pointer;
+}
+
+.about-images img.bottom-image {
+  top: 30px;
+  left: 30px;
+  opacity: 0.75;
+  z-index: 1;
+}
+
+.about-images img.top-image {
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.about-images img:hover {
+  transform: scale(1.05);
+  z-index: 3;
+  opacity: 1 !important;
+}
+
+/* About text - Enhanced with IUB branding */
+.about-text {
+  flex: 1 1 550px;
+  background-color: var(--iub-off-white);
+  padding: var(--iub-spacing-xl) var(--iub-spacing-xl);
+  border-radius: var(--iub-border-radius-xl);
+  box-shadow: var(--iub-shadow-lg);
+  font-size: 0.95rem;
+  color: var(--iub-dark-gray);
+  line-height: 1.6;
+  border-left: 4px solid var(--iub-primary-blue);
+}
+
+.about-text h2 {
+  color: var(--iub-primary-blue);
+  margin-bottom: var(--iub-spacing-lg);
+  border-bottom: 3px solid var(--iub-gold);
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+/* Find More Button - Enhanced with IUB branding */
+.btn-container {
+  text-align: center;
+  margin-bottom: var(--iub-spacing-xxl);
+}
+
+.btn-find-more {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+  border: none;
+  padding: var(--iub-spacing-md) var(--iub-spacing-xl);
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: var(--iub-border-radius-lg);
+  cursor: pointer;
+  box-shadow: var(--iub-shadow-lg);
+  transition: all var(--iub-transition-normal);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-find-more::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left var(--iub-transition-slow);
+}
+
+.btn-find-more:hover {
+  background-color: var(--iub-secondary-blue);
+  box-shadow: var(--iub-shadow-xl);
+  transform: translateY(-2px);
+}
+
+.btn-find-more:hover::before {
+  left: 100%;
+}
+
+/* Footer - Enhanced with IUB branding */
+footer {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+  padding: var(--iub-spacing-xl) var(--iub-spacing-xl);
+  font-size: 0.9rem;
+  position: relative;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--iub-gold), var(--iub-light-gold), var(--iub-gold));
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--iub-spacing-xl);
+}
+
+.footer-logo-social {
+  flex: 1 1 220px;
+}
+
+.footer-logo-social img.footer-logo {
+  max-width: 140px;
+  margin-bottom: var(--iub-spacing-lg);
+  transition: transform var(--iub-transition-fast);
+}
+
+.footer-logo-social img.footer-logo:hover {
+  transform: scale(1.05);
+}
+
+.social-icons {
+  display: flex;
+  gap: var(--iub-spacing-md);
+}
+
+.social-icon {
+  color: var(--iub-white);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--iub-transition-fast);
+  cursor: pointer;
+  padding: var(--iub-spacing-xs);
+  border-radius: var(--iub-border-radius-sm);
+}
+
+.social-icon:hover {
+  color: var(--iub-gold);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer-section {
+  flex: 1 1 180px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin-bottom: var(--iub-spacing-sm);
+}
+
+.footer-links ul li a {
+  color: var(--iub-white);
+  text-decoration: none;
+  transition: color var(--iub-transition-fast);
+  position: relative;
+}
+
+.footer-links ul li a:hover {
+  color: var(--iub-gold);
+}
+
+.footer-links ul li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--iub-gold);
+  transition: width var(--iub-transition-fast);
+}
+
+.footer-links ul li a:hover::after {
+  width: 100%;
+}
+
+.footer-address p, .footer-contact p {
+  color: #fff !important;
+}
+.footer-contact a {
+  color: #fff !important;
+}
+
+/* Responsive Design - Enhanced with IUB branding */
+@media (max-width: 900px) {
+  .about-section {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--iub-spacing-lg);
+  }
+  
+  .about-images {
+    position: relative;
+    width: 90vw;
+    height: 280px;
+    margin-bottom: var(--iub-spacing-lg);
+  }
+  
+  .about-images img {
+    position: absolute;
+    width: 90vw;
+    height: 280px;
+    object-fit: cover;
+  }
+  
+  .about-images img.bottom-image {
+    top: 20px;
+    left: 20px;
+  }
+  
+  .about-images img.top-image {
+    top: 0;
+    left: 0;
+  }
+  
+  .about-text {
+    flex: 1 1 100%;
+    max-width: 90vw;
+    padding: var(--iub-spacing-lg);
+  }
+  
+  .navbar {
+    flex-direction: column;
+    gap: var(--iub-spacing-md);
+    padding: var(--iub-spacing-md) var(--iub-spacing-lg);
+  }
+  
+  .navbar nav {
+    display: flex;
+    gap: var(--iub-spacing-md);
+  }
+  
+  .btn-find-more {
+    padding: var(--iub-spacing-md) var(--iub-spacing-lg);
+    font-size: 1rem;
+  }
+  
+  .banner {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar .logo span {
+    font-size: 0.8rem;
+  }
+  
+  .about-text h2 {
+    font-size: 1.5rem;
+  }
+  
+  .btn-find-more {
+    padding: var(--iub-spacing-sm) var(--iub-spacing-md);
+    font-size: 0.9rem;
+  }
+  
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .footer-section {
+    width: 100%;
+    margin-bottom: var(--iub-spacing-lg);
+  }
+}

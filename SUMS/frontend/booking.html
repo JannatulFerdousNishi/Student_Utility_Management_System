@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Gym Slot - IUB Student Portal</title>
+  <link rel="stylesheet" href="../css/iub-theme.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+  <link rel="stylesheet" href="../css/utility.css" />
+  <link rel="stylesheet" href="../css/booking.css" />
+</head>
+<body>
+  <!-- Standardized Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="../picture/iub_logo.png" alt="IUB Logo" />
+      <span>Independent University, Bangladesh</span>
+    </div>
+    <nav>
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <div class="dropdown">
+          <a href="#" class="dropbtn">GymService</a>
+          <div class="dropdown-content">
+            <a href="schedule.html">Schedule</a>
+            <a href="booking.html">Gym Service</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#" class="dropbtn">ShuttleService</a>
+          <div class="dropdown-content">
+            <a href="route.html">Route</a>
+            <a href="time.html">Shuttle Service</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="#" class="dropbtn">Students</a>
+          <div class="dropdown-content">
+            <a href="profile.html">Profile</a>
+            <a href="password.html">Change Password</a>
+            <a href="login.html">Logout</a>
+          </div>
+        </div>
+      </nav>
+  </header>
+
+  <!-- Hero/Background Section -->
+  <section class="background-section">
+    <div class="booking-main">
+      <div class="booking-card booking-form-card">
+        <h1 class="form-title">Book Your Gym Slot</h1>
+        <form id="booking-form" class="modern-booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="select_day"><span class="form-icon">📅</span> Select Day</label>
+              <select id="select_day" name="select_day" required>
+                <option value="">-- Select Day --</option>
+                <option value="Sunday">Sunday</option>
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="select_time"><span class="form-icon">⏰</span> Select Time Slot</label>
+              <select id="select_time" name="select_time" required>
+                <option value="">-- Select Time --</option>
+                <option value="10:00 - 11:00">10:00AM - 11:00AM</option>
+                <option value="11:00 - 12:00">11:00AM - 12:00Am</option>
+                <option value="12:00 - 1:00">12:00AM - 1:00Pm</option>
+                <option value="1:00 - 2:00">1:00PM - 2:00PM</option>
+                <option value="2:00 - 3:00">2:00PM - 3:00PM</option>
+                <option value="3:00 - 4:00">3:00PM - 4:00PM</option>
+                <option value="4:00 - 5:00">5:00 PM - 6:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="package"><span class="form-icon">🎫</span> Select Package</label>
+              <select id="package" name="package" required>
+                <option value="">-- Select Package --</option>
+                <option value="monthly" data-price="200">Monthly - ৳200</option>
+                <option value="per_slot" data-price="500">Semester Wise - ৳500</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label><span class="form-icon">💳</span> Payment Method</label>
+              <div class="payment-method-options">
+                <div class="payment-method-option">
+                  <input type="radio" id="card" name="payment_method" value="card" required />
+                  <label for="card">Credit/Debit Card</label>
+                </div>
+                <div class="payment-method-option">
+                  <input type="radio" id="mobile" name="payment_method" value="mobile" />
+                  <label for="mobile">Mobile Banking (bKash, Nagad)</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="form-row payment-details-row">
+            <div class="form-group" id="card-info">
+              <label for="card-number">Card Number</label>
+              <input type="text" id="card-number" name="card_number" pattern="\d{16}" maxlength="16" placeholder="1234 5678 9012 3456" />
+              <label for="expiry">Expiry Date</label>
+              <input type="month" id="expiry" name="expiry" />
+              <label for="cvv">CVV</label>
+              <input type="text" id="cvv" name="cvv" pattern="\d{3}" maxlength="3" />
+            </div>
+            <div class="form-group" id="mobile-info" style="display:none;">
+              <label for="mobile-number">Mobile Number</label>
+              <input type="tel" id="mobile-number" name="mobile_number" placeholder="01XXXXXXXXX" pattern="\d{11}" />
+              <input type="text" id="txn-number" name="txn_number" placeholder="Transaction Number" />
+              <p class="mobile-payment-hint">Send the payment to 01715150725 (bKash/Nagad)</p>
+            </div>
+          </div>
+          <button type="submit" id="submit-btn" class="modern-btn">Book Slot</button>
+          <div id="message" class="message-area" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Standardized Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo-social">
+        <img src="../picture/iub_logo.png" alt="IUB Logo" class="footer-logo" />
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook" class="social-icon facebook">
+            <!-- SVG omitted for brevity -->
+          </a>
+          <a href="#" aria-label="Twitter" class="social-icon twitter">
+            <!-- SVG omitted for brevity -->
+          </a>
+          <a href="#" aria-label="YouTube" class="social-icon youtube">
+            <!-- SVG omitted for brevity -->
+          </a>
+        </div>
+      </div>
+      <div class="footer-section footer-links">
+        <ul>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Maps</a></li>
+        </ul>
+      </div>
+      <div class="footer-section footer-address">
+        <p><strong>Address:</strong><br />
+          Independent University, Bangladesh<br />
+          Plot 16, Block B, Aftabuddin Ahmed Road<br />
+          Bashundhara Residential Area, Dhaka 1245<br />
+          Bangladesh
+        </p>
+      </div>
+      <div class="footer-section footer-contact">
+        <p><strong>Contact Info:</strong><br />
+          Phone: 88-02-8431645-53, 8432065-76<br />
+          Hotline: 880 9612-939393<br />
+          Fax: 88-02-8431991<br />
+          Email: <a href="mailto:info@iub.edu.bd">info@iub.edu.bd</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/booking.js"></script>
+</body>
+</html>

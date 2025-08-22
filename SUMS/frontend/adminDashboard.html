@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Dashboard - IUB Student Portal</title>
+  <link rel="stylesheet" href="../css/iub-theme.css" />
+  <link rel="stylesheet" href="../css/adminDashboard.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.js"></script>
+  <style>
+.stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      margin: 32px 0 24px 0;
+      justify-content: flex-start;
+    }
+    .stat-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(241, 241, 244, 0.08);
+      padding: 28px 32px 20px 32px;
+      min-width: 180px;
+      flex: 1 1 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      position: relative;
+    }
+    .stat-card h3 {
+      margin: 0 0 10px 0;
+      font-size: 1.1rem;
+      color: #1a237e;
+      font-weight: 600;
+    }
+    .stat-badge {
+      font-size: 2.2rem;
+      font-weight: bold;
+      border-radius: 8px;
+      padding: 8px 22px;
+      margin-top: 4px;
+      color: #fff;
+      display: inline-block;
+    }
+    .stat-gym-bookings { background: #3949ab; }
+    .stat-shuttle-bookings { background: #1565c0; }
+    .stat-students { background: #e53935; }
+    
+    .dashboard-chart-container {
+      display: flex;
+      gap: 24px;
+      margin-top: 32px;
+      flex-wrap: wrap;
+    }
+    
+    .chart-section {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(241, 241, 244, 0.08);
+      padding: 24px;
+      flex: 1;
+      min-width: 400px;
+    }
+    
+    .chart-section h3 {
+      margin: 0 0 20px 0;
+      font-size: 1.2rem;
+      color: #1a237e;
+      font-weight: 600;
+    }
+    
+    .chart-container {
+      position: relative;
+      height: 400px;
+      width: 100%;
+    }
+    
+    @media (max-width: 900px) {
+      .stats { gap: 12px; }
+      .stat-card { padding: 18px 10px 12px 10px; min-width: 120px; }
+      .stat-badge { font-size: 1.3rem; padding: 6px 10px; }
+      .dashboard-chart-container { flex-direction: column; }
+      .chart-section { min-width: auto; }
+      .chart-container { height: 300px; }
+    }
+    </style>
+</head>
+<body>
+  <div class="admin-dashboard">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <img src="../picture/iub_logo.png" alt="IUB Logo" />
+        <span>IUB Admin</span>
+      </div>
+      <nav>
+        <ul>
+          <li class="active"><span>Dashboard</span></li>
+          <li><span>Gym Service</span>
+            <ul>
+              <li><a href="gymservice.html" id="gym-service-admin-link">Manage Gym Service</a></li>
+            </ul>
+          </li>
+          <li><span>Shuttle Service</span>
+            <ul>
+              <li><a href="shuttleservice.html" id="shuttle-service-admin-link">Manage Shuttle Service</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <h1>Admin Dashboard</h1>
+        <div class="admin-profile">
+          <img src="../picture/image-300.JPG" alt="Admin" />
+          <span>Admin</span>
+        </div>
+      </header>
+      <section class="dashboard-content">
+        <div class="welcome">
+          <h2>Welcome, Admin!</h2>
+          <p>Manage all services, bookings, payments, and users from this dashboard.</p>
+        </div>
+        <div class="stats">
+          <div class="stat-card">
+            <h3>Gym Bookings</h3>
+            <span id="gym-bookings-count" class="stat-badge stat-gym-bookings">0</span>
+          </div>
+          <div class="stat-card">
+            <h3>Shuttle Bookings</h3>
+            <span id="shuttle-bookings-count" class="stat-badge stat-shuttle-bookings">0</span>
+          </div>
+          <div class="stat-card">
+            <h3>Total Students</h3>
+            <span id="student-count" class="stat-badge stat-students">0</span>
+          </div>
+        </div>
+        <div class="dashboard-chart-container">
+          <div class="chart-section">
+            <h3>Booking Distribution</h3>
+            <div class="chart-container">
+              <canvas id="serviceChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <script src="../js/adminDashboard.js"></script>
+</body>
+</html>

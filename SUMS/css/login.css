@@ -1,0 +1,351 @@
+/* Apply styles to body */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh; /* Full height */
+  display: flex;
+  flex-direction: column;
+  background-color: #f4f4f4; /* Fallback color */
+}
+
+/* Navbar - Enhanced with IUB branding */
+.navbar {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--iub-spacing-md) var(--iub-spacing-xl);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: var(--iub-shadow-md);
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: var(--iub-spacing-md);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.navbar .logo img {
+  width: 50px;
+  height: auto;
+  transition: transform var(--iub-transition-fast);
+}
+
+.navbar .logo img:hover {
+  transform: scale(1.05);
+}
+
+.navbar nav a {
+  color: var(--iub-white);
+  margin-left: var(--iub-spacing-lg);
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color var(--iub-transition-fast);
+  position: relative;
+}
+
+.navbar nav a:hover {
+  color: var(--iub-gold);
+}
+
+.navbar nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--iub-gold);
+  transition: width var(--iub-transition-fast);
+}
+
+.navbar nav a:hover::after {
+  width: 100%;
+}
+
+/* Background Section */
+.background-section {
+  background-image: url("../picture/image_1.jpeg"); /* Add the background image */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Ensures the background stays in place when scrolling */
+  flex: 1; /* Allow the background section to fill the space between the header and footer */
+  display: flex;
+  justify-content: flex-end; /* Align content to the right */
+  align-items: center;
+  height: calc(
+    100vh - 120px
+  ); /* Adjust height to avoid overlap with the header and footer */
+}
+
+/* Login Box */
+.login-box {
+  background-color: rgba(255, 255, 255, 0.9); /* Light transparent background */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 20px;
+}
+
+/* Form Styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input[type="email"],
+input[type="password"],
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+}
+
+button[type="submit"] {
+  background-color: #003366;
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #0055a5;
+}
+
+/* Signup link styling */
+.signup-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.signup-link a {
+  color: #003366;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* Footer - Enhanced with IUB branding */
+footer {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+  padding: var(--iub-spacing-xl) var(--iub-spacing-xl);
+  font-size: 0.9rem;
+  position: relative;
+}
+
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--iub-gold),
+    var(--iub-light-gold),
+    var(--iub-gold)
+  );
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--iub-spacing-xl);
+}
+
+.footer-logo-social {
+  flex: 1 1 220px;
+}
+
+.footer-logo-social img.footer-logo {
+  max-width: 140px;
+  margin-bottom: var(--iub-spacing-lg);
+  transition: transform var(--iub-transition-fast);
+}
+
+.footer-logo-social img.footer-logo:hover {
+  transform: scale(1.05);
+}
+
+.social-icons {
+  display: flex;
+  gap: var(--iub-spacing-md);
+}
+
+.social-icon {
+  color: var(--iub-white);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color var(--iub-transition-fast);
+  cursor: pointer;
+  padding: var(--iub-spacing-xs);
+  border-radius: var(--iub-border-radius-sm);
+}
+
+.social-icon:hover {
+  color: var(--iub-gold);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer-section {
+  flex: 1 1 180px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin-bottom: var(--iub-spacing-sm);
+}
+
+.footer-links ul li a {
+  color: var(--iub-white);
+  text-decoration: none;
+  transition: color var(--iub-transition-fast);
+  position: relative;
+}
+
+.footer-links ul li a:hover {
+  color: var(--iub-gold);
+}
+
+.footer-links ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: var(--iub-gold);
+  transition: width var(--iub-transition-fast);
+}
+
+.footer-links ul li a:hover::after {
+  width: 100%;
+}
+
+.footer-address p,
+.footer-contact p {
+  color: #fff !important;
+}
+.footer-contact a {
+  color: #fff !important;
+}
+
+/* Responsive Design - Enhanced with IUB branding */
+@media (max-width: 900px) {
+  .about-section {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--iub-spacing-lg);
+  }
+
+  .about-images {
+    position: relative;
+    width: 90vw;
+    height: 280px;
+    margin-bottom: var(--iub-spacing-lg);
+  }
+
+  .about-images img {
+    position: absolute;
+    width: 90vw;
+    height: 280px;
+    object-fit: cover;
+  }
+
+  .about-images img.bottom-image {
+    top: 20px;
+    left: 20px;
+  }
+
+  .about-images img.top-image {
+    top: 0;
+    left: 0;
+  }
+
+  .about-text {
+    flex: 1 1 100%;
+    max-width: 90vw;
+    padding: var(--iub-spacing-lg);
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: var(--iub-spacing-md);
+    padding: var(--iub-spacing-md) var(--iub-spacing-lg);
+  }
+
+  .navbar nav {
+    display: flex;
+    gap: var(--iub-spacing-md);
+  }
+
+  .btn-find-more {
+    padding: var(--iub-spacing-md) var(--iub-spacing-lg);
+    font-size: 1rem;
+  }
+
+  .banner {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar .logo span {
+    font-size: 0.8rem;
+  }
+
+  .about-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .btn-find-more {
+    padding: var(--iub-spacing-sm) var(--iub-spacing-md);
+    font-size: 0.9rem;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-section {
+    width: 100%;
+    margin-bottom: var(--iub-spacing-lg);
+  }
+}

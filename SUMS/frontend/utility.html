@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IUB Student Utility Management System</title>
+  <link rel="stylesheet" href="../css/iub-theme.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+  <link rel="stylesheet" href="../css/utility.css" />
+</head>
+<body>
+
+  <!-- Standardized Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="../picture/iub_logo.png" alt="IUB Logo" />
+      <span>Independent University, Bangladesh</span>
+    </div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">GymService</a>
+        <div class="dropdown-content">
+          <a href="schedule.html">Schedule</a>
+          <a href="booking.html">Gym Service</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">ShuttleService</a>
+        <div class="dropdown-content">
+          <a href="route.html">Route</a>
+          <a href="time.html">Shuttle Service</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">Students</a>
+        <div class="dropdown-content">
+          <a href="profile.html">Profile</a>
+          <a href="password.html">Change Password</a>
+          <a href="login.html">Logout</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Gym Service Module Section -->
+    <section id="gym-service">
+      <h2>Gym Service Module</h2>
+      <p>The Gym Management Module is designed to streamline the scheduling, booking, and payment processes for gym slots. It allows students to view available gym slots and make bookings, while providing administrative users (e.g., DoSA) with the tools to manage gym slot availability. The core features include a calendar view of gym schedules, where each time slot displays its availability status (Available, Booked, Full). Admin users have exclusive access to create, update, or delete gym slots through a user-friendly form interface, which can include specifying the date, time, and maximum capacity of the slot. On the student side, the system allows users to book available slots through a simple and intuitive interface, where slots that are full or already booked are clearly marked. Filters are included for easier navigation of available slots based on time of day (morning, afternoon, evening), and hover effects provide additional slot details, including the remaining availability and cancellation policies. Additionally, the Gym Payment and Bill Generation feature enables students to select packages, make payments, and receive confirmation of their bookings. The overall design ensures responsiveness on all devices, with a clear separation of admin functions and student interaction to maintain a smooth, secure, and efficient user experience.</p>
+
+      <!-- Gym Image Slider -->
+      <div class="slider-container">
+        <div class="slider slider-gym">
+          <img src="../picture/image_20.jpeg" alt="Gym Image 20" />
+          <img src="../picture/image_21.jpeg" alt="Gym Image 21" />
+          <img src="../picture/image_22.jpeg" alt="Gym Image 22" />
+          <img src="../picture/image_23.jpeg" alt="Gym Image 23" />
+          <img src="../picture/image_24.jpeg" alt="Gym Image 24" />
+          <img src="../picture/image_25.jpeg" alt="Gym Image 25" />
+        </div>
+        <button class="prev-btn prev-btn-gym" aria-label="Previous Slide">&#10094;</button>
+        <button class="next-btn next-btn-gym" aria-label="Next Slide">&#10095;</button>
+      </div>
+    </section>
+
+    <!-- Shuttle Service Module Section -->
+    <section id="shuttle-service">
+      <h2>Shuttle Service Module</h2>
+      <p>The Shuttle Service Module is designed to manage the university's shuttle routes, schedules, and seat bookings. This module offers students and staff a clear timetable for shuttle services, with features for booking seats on specific routes and times. Admins can manage shuttle routes by adding, updating, or deleting routes, specifying operating hours, and setting days of operation. A detailed timetable provides real-time shuttle schedules, and users can filter routes based on time and date. Students can reserve seats by selecting their preferred route, time, and date, with real-time seat availability updates shown on an interactive seat map. The system ensures that double bookings are prevented, and users can cancel or modify bookings up to a certain cutoff time. The system also includes optional notifications for users about delays or cancellations. Admins have access to detailed analytics and reporting, such as booking trends and route popularity, which can help in capacity planning and adjusting shuttle services accordingly. With role-based access and real-time updates, the Shuttle Service Module ensures that both users and admins have an efficient and seamless experience when managing shuttle transportation needs.</p>
+
+      <!-- Shuttle Image Slider -->
+      <div class="slider-container">
+        <div class="slider slider-shuttle">
+          <img src="../picture/image_26.jpeg" alt="Shuttle Image 26" />
+          <img src="../picture/image_27.jpeg" alt="Shuttle Image 27" />
+          <img src="../picture/image_28.jpeg" alt="Shuttle Image 28" />
+          <img src="../picture/image_29.jpeg" alt="Shuttle Image 29" />
+          <img src="../picture/image_30.jpeg" alt="Shuttle Image 30" />
+        </div>
+        <button class="prev-btn prev-btn-shuttle" aria-label="Previous Slide">&#10094;</button>
+        <button class="next-btn next-btn-shuttle" aria-label="Next Slide">&#10095;</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Standardized Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo-social">
+        <img src="../picture/iub_logo.png" alt="IUB Logo" class="footer-logo" />
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook" class="social-icon facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#fff" width="20" height="20"><path d="M22.675 0h-21.35C.594 0 0 .593 0 1.325v21.351C0 23.406.594 24 1.325 24h11.494v-9.294H9.691v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.312h3.59l-.467 3.622h-3.123V24h6.116c.73 0 1.324-.594 1.324-1.324V1.325C24 .593 23.406 0 22.675 0z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="social-icon twitter">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#fff" width="20" height="20"><path d="M23.954 4.569c-.885.389-1.83.654-2.825.775 1.014-.611 1.794-1.574 2.163-2.724-.949.564-2.004.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-2.723 0-4.928 2.206-4.928 4.928 0 .39.045.765.127 1.124-4.094-.205-7.725-2.166-10.157-5.144-.424.729-.666 1.577-.666 2.476 0 1.708.869 3.215 2.188 4.099-.807-.026-1.566-.247-2.229-.616v.061c0 2.385 1.693 4.374 3.946 4.827-.413.111-.849.171-1.296.171-.317 0-.626-.03-.928-.086.627 1.956 2.444 3.377 4.6 3.418-1.68 1.319-3.809 2.106-6.102 2.106-.396 0-.787-.023-1.175-.068 2.179 1.397 4.768 2.213 7.548 2.213 9.055 0 14-7.5 14-14 0-.213-.004-.425-.014-.636.961-.694 1.8-1.562 2.46-2.549z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="social-icon youtube">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#fff" width="20" height="20"><path d="M19.615 3.184c-1.75-.048-6.743-.048-6.743-.048s-4.992 0-6.742.048c-1.597.043-2.77 1.39-2.77 3.02v7.592c0 1.63 1.173 2.977 2.77 3.02 1.75.048 6.742.048 6.742.048s4.993 0 6.743-.048c1.596-.043 2.77-1.39 2.77-3.02v-7.592c0-1.63-1.174-2.977-2.77-3.02zm-11.615 8.82v-5.816l5.11 2.908-5.11 2.908z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-section footer-links">
+        <ul>
+          <li><a href="#">Terms of Use</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Maps</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section footer-address">
+        <p><strong>Address:</strong><br />
+          Independent University, Bangladesh<br />
+          Plot 16, Block B, Aftabuddin Ahmed Road<br />
+          Bashundhara Residential Area, Dhaka 1245<br />
+          Bangladesh
+        </p>
+      </div>
+
+      <div class="footer-section footer-contact">
+        <p><strong>Contact Info:</strong><br />
+          Phone: 88-02-8431645-53, 8432065-76<br />
+          Hotline: 880 9612-939393<br />
+          Fax: 88-02-8431991<br />
+          Email: <a href="mailto:info@iub.edu.bd">info@iub.edu.bd</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="../js/utility.js"></script>
+</body>
+</html>

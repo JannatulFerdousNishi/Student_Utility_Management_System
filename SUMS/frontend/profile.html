@@ -1,0 +1,100 @@
+<!--
+  NOTE: This is a user-only profile page. Users can only view and edit their own profile, see their own booking and payment history.
+  No admin controls or links should be present here.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Profile - IUB Student Portal</title>
+  <link rel="stylesheet" href="../css/iub-theme.css" />
+  <link rel="stylesheet" href="../css/profile.css" />
+</head>
+<body>
+  <!-- Standardized Navigation Bar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="../picture/iub_logo.png" alt="IUB Logo" />
+      <span>Independent University, Bangladesh</span>
+    </div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">GymService</a>
+        <div class="dropdown-content">
+          <a href="schedule.html">Schedule</a>
+          <a href="booking.html">Gym Service</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">ShuttleService</a>
+        <div class="dropdown-content">
+          <a href="route.html">Route</a>
+          <a href="time.html">Shuttle Service</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <a href="#" class="dropbtn">Students</a>
+        <div class="dropdown-content">
+          <a href="profile.html">Profile</a>
+          <a href="password.html">Change Password</a>
+          <a href="login.html">Logout</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="profile-main">
+    <section class="profile-card">
+      <h2>Student Profile</h2>
+      <div class="profile-info">
+        <img src="../picture/image-400.JPG" alt="Profile Picture" class="profile-pic" />
+        <div class="profile-details">
+          <p><strong>Name:</strong> <span id="profile-name">Loading...</span></p>
+          <p><strong>Email:</strong> <span id="profile-email">Loading...</span></p>
+          <p><strong>Role:</strong> <span id="profile-role">Loading...</span></p>
+        </div>
+      </div>
+      <button id="edit-profile-btn">Edit Profile</button>
+      <form id="edit-profile-form" class="hidden">
+        <input type="text" id="edit-name" placeholder="Name" required />
+        <button type="submit">Save</button>
+        <button type="button" id="cancel-edit">Cancel</button>
+      </form>
+    </section>
+
+    <section class="history-section">
+      <h3>Booking History</h3>
+      <div id="booking-history">Loading...</div>
+      <!-- Payment History section removed -->
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo-social">
+        <img src="../picture/iub_logo.png" alt="IUB Logo" class="footer-logo" />
+      </div>
+      <div class="footer-section footer-address">
+        <p><strong>Address:</strong><br />
+          Independent University, Bangladesh<br />
+          Plot 16, Block B, Aftabuddin Ahmed Road<br />
+          Bashundhara Residential Area, Dhaka 1245<br />
+          Bangladesh
+        </p>
+      </div>
+      <div class="footer-section footer-contact">
+        <p><strong>Contact Info:</strong><br />
+          Phone: 88-02-8431645-53, 8432065-76<br />
+          Hotline: 880 9612-939393<br />
+          Fax: 88-02-8431991<br />
+          Email: <a href="mailto:info@iub.edu.bd">info@iub.edu.bd</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/profile.js"></script>
+</body>
+</html> 

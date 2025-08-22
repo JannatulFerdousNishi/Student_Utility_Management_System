@@ -1,0 +1,284 @@
+/* Import IUB Theme */
+@import url('iub-theme.css');
+
+/* Utility Page Specific Styles - Enhanced with IUB branding */
+body {
+  font-family: var(--iub-font-primary);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar Styles - Enhanced with IUB branding */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--iub-spacing-md) var(--iub-spacing-lg);
+  background-color: var(--iub-primary-blue);
+  box-shadow: var(--iub-shadow-md);
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: var(--iub-spacing-md);
+}
+
+.navbar .logo img {
+  width: 40px;
+  height: auto;
+  transition: transform var(--iub-transition-fast);
+}
+
+.navbar .logo img:hover {
+  transform: scale(1.05);
+}
+
+.navbar .dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.navbar .dropbtn {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+  padding: var(--iub-spacing-sm) var(--iub-spacing-md);
+  text-decoration: none;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  transition: all var(--iub-transition-fast);
+  border-radius: var(--iub-border-radius-sm);
+}
+
+.navbar .dropbtn:hover {
+  background-color: var(--iub-secondary-blue);
+  color: var(--iub-white);
+}
+
+.navbar .dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: var(--iub-white);
+  min-width: 180px;
+  box-shadow: 0 8px 32px 0 rgba(31,38,135,0.25), 0 1.5px 8px rgba(212,175,55,0.08);
+  z-index: 2000;
+  border-radius: var(--iub-border-radius-md);
+  border: 2px solid var(--iub-gold);
+  overflow: hidden;
+  padding: 0.5rem 0;
+}
+
+.navbar .dropdown-content a {
+  color: var(--iub-dark-gray);
+  padding: 1rem 1.5rem;
+  text-decoration: none;
+  display: block;
+  font-size: 1.08rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar .dropdown-content a:hover {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+}
+
+/* Show dropdown on hover */
+.navbar .dropdown:hover .dropdown-content {
+  display: block;
+  /* Add a slight overlay for focus */
+  box-shadow: 0 12px 32px 0 rgba(26,59,133,0.18), 0 2px 8px rgba(212,175,55,0.10);
+}
+
+.navbar .dropdown:hover .dropbtn {
+  background-color: var(--iub-secondary-blue);
+}
+
+/* Image Slider - Enhanced with IUB branding */
+.slider-container {
+  width: 30%;
+  position: relative;
+  margin: var(--iub-spacing-lg) auto;
+  overflow: hidden;
+  border-radius: var(--iub-border-radius-lg);
+  box-shadow: var(--iub-shadow-lg);
+}
+
+.slider {
+  display: flex;
+  transition: transform 5s ease;
+}
+
+.slider img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: var(--iub-border-radius-lg);
+}
+
+.slider-container .prev-btn,
+.slider-container .next-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(26, 59, 133, 0.8);
+  color: var(--iub-white);
+  font-size: 1.5rem;
+  padding: var(--iub-spacing-sm);
+  cursor: pointer;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--iub-transition-fast);
+}
+
+.slider-container .prev-btn:hover,
+.slider-container .next-btn:hover {
+  background-color: var(--iub-primary-blue);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.slider-container .prev-btn {
+  left: var(--iub-spacing-sm);
+}
+
+.slider-container .next-btn {
+  right: var(--iub-spacing-sm);
+}
+
+/* Sections - Enhanced with IUB branding */
+section {
+  padding: var(--iub-spacing-lg);
+  margin: var(--iub-spacing-md) 0;
+  background-color: var(--iub-off-white);
+  border-radius: var(--iub-border-radius-lg);
+  box-shadow: var(--iub-shadow-sm);
+  border-left: 4px solid var(--iub-primary-blue);
+}
+
+section h2 {
+  font-size: 1.5rem;
+  color: var(--iub-primary-blue);
+  margin-bottom: var(--iub-spacing-md);
+  font-weight: 600;
+}
+
+section p {
+  font-size: 1rem;
+  color: var(--iub-dark-gray);
+  line-height: 1.6;
+}
+
+/* Footer - Enhanced with IUB branding */
+footer {
+  background-color: var(--iub-primary-blue);
+  color: var(--iub-white);
+  padding: var(--iub-spacing-lg);
+  position: relative;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--iub-gold), var(--iub-light-gold), var(--iub-gold));
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: var(--iub-spacing-lg);
+}
+
+.footer-section {
+  flex: 1;
+}
+
+.social-icons {
+  display: flex;
+  gap: var(--iub-spacing-md);
+}
+
+.social-icon {
+  text-decoration: none;
+  color: var(--iub-white);
+  transition: color var(--iub-transition-fast);
+  padding: var(--iub-spacing-xs);
+  border-radius: var(--iub-border-radius-sm);
+}
+
+.social-icon:hover {
+  color: var(--iub-gold);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Media Queries for Responsive Design - Enhanced with IUB branding */
+@media screen and (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .slider img {
+    width: 80%;
+  }
+
+  .footer-section {
+    width: 100%;
+    margin-bottom: var(--iub-spacing-md);
+  }
+
+  .footer-logo-social {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+
+  .footer-logo {
+    width: 100px;
+    margin-bottom: var(--iub-spacing-md);
+  }
+  
+  .navbar {
+    flex-direction: column;
+    gap: var(--iub-spacing-sm);
+    padding: var(--iub-spacing-sm) var(--iub-spacing-md);
+  }
+  
+  .slider-container {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .navbar .logo span {
+    display: none;
+  }
+  
+  .slider-container {
+    width: 95%;
+  }
+  
+  section {
+    padding: var(--iub-spacing-md);
+  }
+}

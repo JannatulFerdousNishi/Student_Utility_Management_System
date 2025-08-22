@@ -1,0 +1,207 @@
+/* gymservice.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f7fa;
+  color: #222;
+}
+
+.admin-dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #1a237e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 32px;
+  box-shadow: 2px 0 8px rgba(30,40,90,0.07);
+}
+.sidebar-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.sidebar-logo img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+}
+.sidebar-logo span {
+  font-weight: bold;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+}
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+.sidebar nav ul li {
+  width: 100%;
+  margin-bottom: 8px;
+}
+.sidebar nav ul li.active,
+.sidebar nav ul li a {
+  display: block;
+  padding: 12px 24px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+.sidebar nav ul li.active,
+.sidebar nav ul li a:hover {
+  background: #3949ab;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.topbar {
+  background: #fff;
+  padding: 24px 32px 16px 32px;
+  border-bottom: 1px solid #e0e4ea;
+  box-shadow: 0 2px 8px rgba(30,40,90,0.03);
+}
+.topbar h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #1a237e;
+}
+
+.card {
+  background: #fff;
+  margin: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(30,40,90,0.08);
+  padding: 32px 24px 24px 24px;
+}
+.table-title-bar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.table-title-bar h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #1a237e;
+  font-weight: 600;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(30,40,90,0.04);
+}
+.styled-table thead {
+  background: #1a237e;
+  color: #fff;
+}
+.styled-table th, .styled-table td {
+  padding: 14px 12px;
+  text-align: left;
+}
+.styled-table tbody tr {
+  border-bottom: 1px solid #e0e4ea;
+  transition: background 0.2s;
+}
+.styled-table tbody tr:nth-child(even) {
+  background: #f4f7fa;
+}
+.styled-table tbody tr:hover {
+  background: #e8eaf6;
+}
+
+.approve-btn {
+  background: #43a047;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 7px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-weight: 500;
+}
+.approve-btn:hover {
+  background: #2e7031;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.95em;
+  font-weight: 600;
+  color: #fff;
+}
+.status-badge.paid {
+  background: #43a047;
+}
+.status-badge.unpaid {
+  background: #e53935;
+}
+.status-badge.booked {
+  background: #3949ab;
+}
+.status-badge.approved {
+  background: #00897b;
+}
+
+.message-area {
+  margin-top: 18px;
+  font-size: 1.1em;
+  color: #e53935;
+  min-height: 24px;
+}
+
+@media (max-width: 900px) {
+  .admin-dashboard {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 12px 0;
+    box-shadow: none;
+  }
+  .main-content {
+    margin: 0;
+  }
+  .card {
+    margin: 16px 0;
+    padding: 16px 6px;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    margin: 0;
+    padding: 6px 2px;
+  }
+  .styled-table th, .styled-table td {
+    padding: 8px 4px;
+    font-size: 0.95em;
+  }
+  .topbar {
+    padding: 12px 8px 8px 8px;
+  }
+} 

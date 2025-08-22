@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shuttle Service Admin</title>
+  <link rel="stylesheet" href="../css/iub-theme.css" />
+  <link rel="stylesheet" href="../css/shuttleBookingAdmin.css" />
+  <link rel="stylesheet" href="../css/shuttlePaymentAdmin.css" />
+  <link rel="stylesheet" href="../css/shuttleservice.css" />
+</head>
+<body>
+  <div class="admin-dashboard">
+    <aside class="sidebar">
+      <div class="sidebar-logo">
+        <img src="../picture/iub_logo.png" alt="IUB Logo" />
+        <span>Shuttle Admin</span>
+      </div>
+      <nav>
+        <ul>
+          <li class="active"><span>Shuttle Service</span></li>
+          <li><a href="adminDashboard.html">Dashboard Home</a></li>
+          <li><a href="login.html">Logout</a>Logout</li>
+        </ul>
+      </nav>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <h1>Shuttle Service Management</h1>
+      </header>
+      <section class="card">
+        <div class="table-title-bar">
+          <h2>Bookings & Payments</h2>
+        </div>
+        <div class="table-responsive">
+          <table id="shuttleServiceTable" class="styled-table">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Route</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Package</th>
+                <th>Payment Method</th>
+                <th>Payment Details</th>
+                <th>Payment Status</th>
+                <th>Booking Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="shuttleServiceList">
+              <!-- Rows will be inserted dynamically -->
+            </tbody>
+          </table>
+        </div>
+        <div id="shuttleservice-message" class="message-area"></div>
+      </section>
+    </main>
+  </div>
+  <script src="../js/shuttleservice.js"></script>
+</body>
+</html> 
